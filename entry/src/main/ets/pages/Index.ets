@@ -1,6 +1,6 @@
 import { common } from '@kit.AbilityKit';
 import { Archive, DamagedSave, openArchive } from '../case/Archive';
-import { CLUES, EVENTS, ROOMS, Progress, accept, choose, clueIds, conclude, fresh, investigate,
+import { CLUES, EVENTS, ROOMS, Progress, SceneEvent, accept, choose, clueIds, conclude, fresh, investigate,
   missing, verdictHint, visit } from '../case/Story';
 import { BLUE, ChoiceTile, FieldRow, GRAY, INK, LIGHT, PAPER, RED, RULE } from './Parts';
 
@@ -233,10 +233,10 @@ struct Index {
         Blank()
         Text('现场  0' + (this.progress.room + 1)).fontSize(13).fontColor(GRAY)
       }.width('100%').height(51).border({ width: { bottom: 1.5 }, color: INK })
-      this.row(this.progress.room * 4)
-      this.row(this.progress.room * 4 + 1)
-      this.row(this.progress.room * 4 + 2)
-      this.row(this.progress.room * 4 + 3)
+      // 以事件本身而非列表中的位置作为标识，切换地点时创建对应的四行。
+      ForEach(EVENTS.filter((item: SceneEvent) => item.room === this.progress.room), (item: SceneEvent) => {
+        this.row(item.id)
+      }, (item: SceneEvent) => item.id.toString())
       Text(this.progress.ending ? '案件已归档，可以回看已调查的内容。' :
         (this.progress.done.length === 12 ? '调查完毕。前往研判，给陈师傅一个答复。' : '点击条目调查或回看。缺少条件时，可查看下一步提示。'))
         .fontSize(14).fontColor(GRAY).lineHeight(21).width('100%').margin({ top: 13 })
