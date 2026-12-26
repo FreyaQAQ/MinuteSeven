@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "minute-seven",
+  "version": "1.0.0",
+  "description": "通过八张证据卡，追查一段没有播出的采访。",
+  "dependencies": {},
+  "devDependencies": { "@ohos/hypium": "1.0.21" }
+}

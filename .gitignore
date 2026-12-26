@@ -1,0 +1,18 @@
+# 构建缓存、本机配置和签名资料一律不进入公开仓库
+**/build/
+**/oh_modules/
+**/.hvigor/
+**/.idea/
+**/local.properties
+**/.preview/
+**/.cxx/
+*.p12
+*.cer
+*.p7b
+*.keystore
+*.jks
+*.pem
+*.key
+*.log
+.env*
+.DS_Store
