@@ -1,0 +1,42 @@
+采集一　来信、初步判断、确认重开、断点恢复和证据收集
+01-letter  已存档 一封听众来信
+02-field 节点  0 / 12     线索  0 / 8 已存档 录音棚手记
+03-gate 节点  0 / 12     线索  0 / 8 已存档 请先完成
+04-outline 节点  1 / 12     线索  1 / 8 已存档 已记录
+05-clock 节点  3 / 12     线索  3 / 8 已存档 已记录
+06-board 节点  3 / 12     线索  3 / 8 已存档 母带波形
+07-hypothesis 节点  3 / 12     线索  3 / 8 已存档 推测已保留
+08-early 节点  3 / 12     线索  3 / 8 已存档 足够材料
+09-withdrawn 节点  3 / 12     线索  3 / 8 已存档 撤回的勘误
+10-cancel 节点  3 / 12     线索  3 / 8 已存档 撤回的勘误
+11-restarted  已存档 接受调查
+12-dialogue 节点  2 / 12     线索  1 / 8 已存档 已记录
+13-export 节点  4 / 12     线索  3 / 8 已存档 已记录
+14-files 节点  4 / 12     线索  3 / 8 已存档 查借调簿
+15-keep 节点  7 / 12     线索  4 / 8 已存档 初步判断还缺
+16-before 节点  7 / 12     线索  4 / 8 已存档 资料室手记
+PID before stop = 18948
+force stop process successfully.
+PID while stopped = []
+start ability successfully.
+PID after start = 24887
+17-after 节点  7 / 12     线索  4 / 8 已读档 资料室手记
+18-restored-choice 节点  7 / 12     线索  4 / 8 已读档 初步判断还缺
+19-versions 节点  8 / 12     线索  5 / 8 已存档 已记录
+20-queue 节点  11 / 12     线索  7 / 8 已存档 已记录
+21-switch 节点  12 / 12     线索  8 / 8 已存档 已记录
+22-complete 节点  12 / 12     线索  8 / 8 已存档 证据齐全
+
+采集二　同一存档在线索板续录，核对上下两屏后结案并重启
+23-board 节点  12 / 12     线索  8 / 8 已存档 双份移交单
+24-last-clues 节点  12 / 12     线索  8 / 8 已存档 切换记录
+25-verified 节点  12 / 12     线索  8 / 8 已存档 切换记录也已核实
+26-broadcast 节点  12 / 12     线索  8 / 8 已存档 补播通知
+PID before stop = 24887
+force stop process successfully.
+PID while stopped = []
+start ability successfully.
+PID after start = 479
+27-epilogue 节点  12 / 12     线索  8 / 8 已读档 补播通知
+PASS  线索板下半页、排错版本结案及结局恢复
+
